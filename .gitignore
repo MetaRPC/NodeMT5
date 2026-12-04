@@ -7,3 +7,6 @@ site/
 1-27.md
 .cache/
 1.md
+
+# MkDocs hook bytecode
+__pycache__/
