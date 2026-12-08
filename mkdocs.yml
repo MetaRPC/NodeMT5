@@ -136,3 +136,6 @@ nav:
     - "13 Grid trader": "Orchestrators/13_Grid_trader.md"
     - "14 Risk manager": "Orchestrators/14_Risk_manager.md"
     - "16 AdaptiveOrchestratorPreset": "Orchestrators/16_AdaptiveOrchestratorPreset.md"
+
+hooks:
+  - hooks/docs_locales.py
