@@ -30,7 +30,7 @@ await sugar.quickConnect(
 console.log('connected?', sugar.isConnected());
 ```
 
-> Need the `MRPC_API_KEY`? Register at [https://mrpc.pro/signup](https://mrpc.pro/signup) — your key is then provisioned automatically and shown in the [MT5 Client API Explorer](https://mrpc.pro/explorer/mt5-client) (*Copy key*). See [Getting Started → API Key](./GETTING_STARTED.md). (Or omit it for keyless `TRIAL` access while testing.)
+> Need the `MRPC_API_KEY`? Register at [https://mrpc.pro/signup](https://mrpc.pro/signup?lang=en&utm_source=github&utm_medium=referral&utm_campaign=sdk_docs_signup&utm_content=nodemt5_en) — your key is then provisioned automatically and shown in the [MT5 Client API Explorer](https://mrpc.pro/explorer/mt5-client) (*Copy key*). See [Getting Started → API Key](./GETTING_STARTED.md). (Or omit it for keyless `TRIAL` access while testing.)
 
 ---
 
