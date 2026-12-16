@@ -9,6 +9,8 @@
 
 **Test a connected demo terminal.** [Read the account summary with Node.js over REST](https://mrpc.pro/sdks/node?lang=en&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=nodemt5_en&platform=mt5#request). Select **MT5** and use your existing terminal ID and API key on the server. [Compare broker server latency](https://mrpc.pro/broker-ping?lang=en&utm_source=github&utm_medium=referral&utm_campaign=sdk_quickstarts&utm_content=nodemt5_en) from Germany and Singapore.
 
+[Check five sample quotes in JavaScript](https://www.typescriptlang.org/play?filetype=js#src=%2F%2F%20MetaRPC%20%7C%20Synthetic%20quotes%20in%20integer%20points%2C%20times%20in%20ms.%20No%20account%20needed.%0Afunction%20check%28bid%2C%20ask%2C%20ageMs%29%20%7B%0A%20%20%20%20if%20%28ageMs%20%3C%200%29%20return%20%22future%22%3B%0A%20%20%20%20if%20%28ageMs%20%3E%202000%29%20return%20%22stale%22%3B%0A%20%20%20%20if%20%28ask%20%3C%20bid%29%20return%20%22crossed%22%3B%0A%20%20%20%20return%20%22spread%3D%22%20%2B%20%28ask%20-%20bid%29%3B%0A%7D%0A%0Afor%20%28const%20%5Bbid%2C%20ask%2C%20time%5D%20of%20%5B%0A%20%20%20%20%5B108420%2C%20108432%2C%209800%5D%2C%20%5B108420%2C%20108432%2C%207999%5D%2C%0A%20%20%20%20%5B108432%2C%20108420%2C%209900%5D%2C%20%5B108420%2C%20108432%2C%2010001%5D%2C%0A%20%20%20%20%5B108420%2C%20108420%2C%208000%5D%2C%0A%5D%29%20%7B%0A%20%20%20%20console.log%28check%28bid%2C%20ask%2C%2010000%20-%20time%29%29%3B%0A%7D%0A) in TypeScript Playground. See how a stale MT5 tick differs from a crossed quote. Use synthetic data only. [Local code and 16 language guides](https://github.com/MetaRPC/MetaRPC/tree/main/quote-check).
+
 <details>
 <summary>Read-only guide in 16 languages</summary>
 
