@@ -32,6 +32,8 @@ The package is installed from this repository (it is not published to the npm re
 
 ## 🏃 How to Run Examples
 
+**Is a missing list the same as an empty list?** In the [offline Node-RED flow in 16 languages](https://github.com/MetaRPC/MetaRPC/tree/main/node-red), compare the two MT5 REST samples. The complete reply has two positions and zero pending orders. The incomplete reply goes to the warning output. Both run locally without credentials.
+
 Clone the repository and run the quickstart example out-of-the-box:
 
 ```bash
