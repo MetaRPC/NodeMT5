@@ -34,6 +34,8 @@ The package is installed from this repository (it is not published to the npm re
 
 ## 🏃 How to Run Examples
 
+**Why does copying 0.03 lots at 1.5× fail on a 0.01 step?** Run a TypeScript check without credentials or orders. [English](docs/All_Guides/SDK_Ecosystem.md) · [Español](docs/All_Guides/SDK_Ecosystem.es.md) · [日本語](docs/All_Guides/SDK_Ecosystem.ja.md) · [Português do Brasil](docs/All_Guides/SDK_Ecosystem.pt-BR.md)
+
 **Is a missing list the same as an empty list?** In the [offline Node-RED flow in 16 languages](https://github.com/MetaRPC/MetaRPC/tree/main/node-red), compare the two MT5 REST samples. The complete reply has two positions and zero pending orders. The incomplete reply goes to the warning output. Both run locally without credentials.
 
 Clone the repository and run the quickstart example out-of-the-box:
